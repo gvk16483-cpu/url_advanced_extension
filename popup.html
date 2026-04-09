@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Structured Page Analyzer</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <section class="panel">
+        <h1>Structured Page Analyzer</h1>
+        <button id="analyzeButton" type="button">Refresh Analysis</button>
+        <p id="statusText" class="status-text">Opening the latest automatic analysis...</p>
+      </section>
+
+      <section class="panel">
+        <h2>Extracted Data</h2>
+        <pre id="output" class="output">{}</pre>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
